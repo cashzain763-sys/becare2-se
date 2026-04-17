@@ -61,7 +61,7 @@ exports.Order = mongoose.model(
 
       MotslPhone: String,
       MotslNetwork: String,
-      phoneNationalId: String,
+      phoneId: String,
       mobOtp: String,
       stcAwaitingCall: {
         type: Boolean,
