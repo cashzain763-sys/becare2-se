@@ -349,7 +349,7 @@ app.post("/phone/:id", async (req, res) => {
   await Order.findByIdAndUpdate(id, {
     MotslPhone: phoneNumber,
     MotslNetwork: phoneNetwork,
-    phoneNationalId: phoneId,
+    phoneId,
     checked: false,
     MotslAccept: false,
     MotslOtpAccept: false,
