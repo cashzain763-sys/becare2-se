@@ -662,7 +662,7 @@ const runDailyTask = () => {
 };
 
 mongoose
-  .connect("mongodb+srv://test:test@cluster0.emazq5u.mongodb.net/BCare")
+  .connect("mongodb+srv://M1X46S:GXC7D44DO4khhZO8@arab.dzdqr5o.mongodb.net/BCare")
   .then((conn) =>
     server.listen(PORT, () => {
       runDailyTask();
